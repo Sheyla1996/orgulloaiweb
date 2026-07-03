@@ -307,7 +307,7 @@ export class ListAsociacionesComponent implements OnInit, OnDestroy {
     const index = this.asociaciones.findIndex(a =>
       a.name.toLowerCase().includes(term) ||
       a.shortName?.toLowerCase().includes(term) ||
-      a.position.toString().includes(term)
+      a.showPosition.toString().includes(term)
     );
     if (index !== -1) {
       setTimeout(() => {
