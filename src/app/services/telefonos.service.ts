@@ -5,7 +5,7 @@ import { Telefono } from "../models/telefono.model";
 
 @Injectable({ providedIn: 'root' })
 export class TelefonosService {
-  private readonly apiBase = 'https://apiorgullo.sheylamartinez.es';
+  private readonly apiBase = '/api';
 
   constructor(private http: HttpClient) {}
 
