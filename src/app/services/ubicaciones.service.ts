@@ -5,7 +5,7 @@ import { Ubicacion } from "../models/ubicacion.model";
 
 @Injectable({ providedIn: 'root' })
 export class UbicacionesService {
-  private readonly apiBase = 'https://apiorgullo.sheylamartinez.es';
+  private readonly apiBase = '/api';
 
   constructor(private http: HttpClient) {}
 
