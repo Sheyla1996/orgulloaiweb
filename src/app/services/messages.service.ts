@@ -4,7 +4,7 @@ import { Observable } from "rxjs";
 
 @Injectable({ providedIn: 'root' })
 export class MessagesService {
-  private readonly apiBase = 'https://apiorgullo.sheylamartinez.es';
+  private readonly apiBase = '/api';
 
   constructor(private http: HttpClient) {}
 
