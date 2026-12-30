@@ -5,7 +5,7 @@ import { Whatsapp } from "../models/whatsapp.model";
 
 @Injectable({ providedIn: 'root' })
 export class WhatsappService {
-  private readonly apiBase = 'https://apiorgullo.sheylamartinez.es';
+  private readonly apiBase = '/api';
 
   constructor(private http: HttpClient) {}
 
