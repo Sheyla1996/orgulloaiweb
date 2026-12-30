@@ -4,7 +4,7 @@ import { Observable } from "rxjs";
 
 @Injectable({ providedIn: 'root' })
 export class SettingsService {
-  private apiUrl = 'https://apiorgullo.sheylamartinez.es';
+  private apiUrl = '/api';
 
   constructor(private http: HttpClient) {}
 
