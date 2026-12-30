@@ -35,7 +35,7 @@ export class FcmService {
           vapidKey: environment.firebaseConfig.vapidKey
         }).then(async token => {
           const topic = localStorage.getItem('topic');
-          await fetch('https://apiorgullo.sheylamartinez.es/push/suscribir', {
+          await fetch('/api/push/suscribir', {
             method: 'POST',
             body: JSON.stringify({ token, topic }),
             headers: { 'Content-Type': 'application/json' }
