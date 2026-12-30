@@ -30,7 +30,7 @@ export interface PulseraPayload {
 
 @Injectable({ providedIn: 'root' })
 export class QrService {
-  private readonly apiBase = 'https://apiorgullo.sheylamartinez.es';
+  private readonly apiBase = '/api';
 
   constructor(private http: HttpClient) {}
 
