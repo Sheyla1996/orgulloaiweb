@@ -20,7 +20,7 @@ export interface UbicacionCompartida {
 
 @Injectable({ providedIn: 'root' })
 export class AsociacionesService {
-  private readonly apiBase = 'https://apiorgullo.sheylamartinez.es';
+  private readonly apiBase = '/api';
 
   constructor(private http: HttpClient) {}
 
