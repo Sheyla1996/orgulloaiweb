@@ -5,9 +5,9 @@
     {
       "name": "api-estatica",
       "urls": [
-        "https://apiorgullo.sheylamartinez.es/asociacion",
-        "https://apiorgullo.sheylamartinez.es/telefono",
-        "https://apiorgullo.sheylamartinez.es/whtasapp"
+        "/api/asociacion",
+        "/api/telefono",
+        "/api/whtasapp"
       ],
       "cacheConfig": {
         "strategy": "performance",
@@ -18,8 +18,8 @@
     {
       "name": "api-viva",
       "urls": [
-        "https://apiorgullo.sheylamartinez.es/ubicacion",
-        "https://apiorgullo.sheylamartinez.es/carroza"
+        "/api/ubicacion",
+        "/api/carroza"
       ],
       "cacheConfig": {
         "strategy": "freshness",
