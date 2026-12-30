@@ -17,7 +17,7 @@ export class WebSocketService {
     if (isPlatformBrowser(this.platformId)) {
       if (this.socket) return;
       this.manuallyClosed = false;
-      this.socket = new WebSocket('wss://apiorgullo.sheylamartinez.es/ws');
+      this.socket = new WebSocket(`${location.protocol === 'https:' ? 'wss:' : 'ws:'}//${location.host}/api/ws`);
 
       this.socket.onopen = () => {
         console.log('✅ WebSocket conectado');
